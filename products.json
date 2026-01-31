@@ -1,0 +1,17 @@
+[
+  {
+    "name": "Product 1",
+    "price": 20,
+    "image": "https://via.placeholder.com/150"
+  },
+  {
+    "name": "Product 2",
+    "price": 35,
+    "image": "https://via.placeholder.com/150"
+  },
+  {
+    "name": "Product 3",
+    "price": 50,
+    "image": "https://via.placeholder.com/150"
+  }
+]
